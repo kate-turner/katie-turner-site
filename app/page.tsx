@@ -1,7 +1,8 @@
-import Hero from "./hero";
+import Hero from "./components/hero";
 import Services from "./services";
-import Projects from "./projects";
-import About from "./about";
+import Projects from "./components/projects";
+import About from "./components/about";
+import ContactForm from "./components/contact-form";
 
 export default function HomePage() {
   return (
@@ -13,9 +14,6 @@ export default function HomePage() {
           <a href="#services">Services</a>
           <a href="#portfolio">Portfolio</a>
           <a href="#about">About</a>
-          <button className="bg-[#e08a67] text-white px-4 py-2 rounded-md">
-            Book a Call
-          </button>
         </nav>
       </header>
 
@@ -23,10 +21,31 @@ export default function HomePage() {
       <Services />
       <Projects />
       <About />
+      <ContactForm />
 
       {/* FOOTER */}
       <footer className="py-10 text-center text-sm text-gray-500">
-        © 2026 Katie Turner Dev · LinkedIn · GitHub · Based in Colorado
+        © 2026 Katie Turner Dev ·{" "}
+        <a
+          href="https://www.linkedin.com/in/katie-turner/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hover:text-[#e08a67] transition"
+          aria-label="LinkedIn profile"
+        >
+          LinkedIn
+        </a>{" "}
+        ·{" "}
+        <a
+          href="https://github.com/kate-turner"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hover:text-[#e08a67] transition"
+          aria-label="GitHub profile"
+        >
+          GitHub
+        </a>{" "}
+        · Based in Colorado
       </footer>
     </main>
   );

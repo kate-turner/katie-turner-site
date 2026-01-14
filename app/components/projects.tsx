@@ -8,15 +8,15 @@ type Project = {
 const projects: Project[] = [
     {
         title: "Service Website & Booking Platform",
-        description: "A wellness website optimized for user experience, integrated scheduling/payments, and strong SEO.",
+        description: "A wellness website optimized for user experience, integrated scheduling/payments, and strong SEO",
         image: "/thequietcurrent.png",
-        technologies: "Next.js · UX · Scheduling Integration · Serverless",
+        technologies: "Next.js · UX · Scheduling Integration · SEO",
     },
     {
         title: "Interactive Mapping Tool",
-        description: "Custom geospatial tool for real-time data visualization.",
+        description: "An interactive geospatial tool with custom layers, satellite imagery, and rich data visualizations",
         image: "/danti.png",
-        technologies: "Mapbox, React",
+        technologies: "Mapbox · React · Data Visualization · Geospatial Analysis",
     },
 ];
 
@@ -45,12 +45,26 @@ export const ProjectCard = ({ project }: ProjectCardProps) => {
 
 export default function Projects() {
     return (
-        <section id="portfolio" className="px-10 py-20 bg-[#7FAFB1]">
-            <h2 className="text-center text-3xl mb-12 text-white">Featured Projects</h2>
+        <section
+            id="portfolio"
+            className="relative bg-cover bg-center"
+            style={{ backgroundImage: "url('/vintagemap.jpg')" }}
+        >
+            {/* Overlay */}
+            <div className="absolute inset-0 bg-black/50" />
 
-            <div className="grid md:grid-cols-2 gap-8">{projects.map((project) => (
-                <ProjectCard key={project.title} project={project} />
-            ))}</div>
+            {/* Content */}
+            <div className="relative z-10 px-10 py-20">
+                <h2 className="text-center text-3xl mb-12 text-white">
+                    Featured Projects
+                </h2>
+
+                <div className="grid md:grid-cols-2 gap-8">
+                    {projects.map((project) => (
+                        <ProjectCard key={project.title} project={project} />
+                    ))}
+                </div>
+            </div>
         </section>
-    )
+    );
 }

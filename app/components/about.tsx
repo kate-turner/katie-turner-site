@@ -13,7 +13,7 @@ export default function About() {
                     />
                 </div>
                 <p className="text-lg text-black">
-                    I’m <strong>Katie Turner</strong>, a frontend developer with a
+                    I’m <strong>Katie Turner</strong>, a software developer with a
                     passion for creating user-friendly and data-driven web
                     applications. Based in Colorado, I work with clients worldwide
                     to deliver exceptional digital solutions.

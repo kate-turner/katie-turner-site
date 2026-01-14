@@ -20,8 +20,7 @@ export default function Hero() {
         <p
           className="text-lg md:text-xl max-w-xl mb-8 text-white drop-shadow-md opacity-0 animate-fade-in-up animation-delay-200"
         >
-          Crafting fast, intuitive web experiences that help businesses
-          and teams shine.
+          Crafting fast, intuitive software and geospatial solutions that help teams and organizations shine.
         </p>
       </div>
     </div>
