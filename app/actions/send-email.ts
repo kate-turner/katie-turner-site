@@ -21,7 +21,7 @@ export async function sendEmail(
 
     try {
         const { error } = await resend.emails.send({
-            from: "Acme <onboarding@resend.dev>",
+            from: "KTurner Dev Customer <onboarding@resend.dev>",
             to: ["turnerkate578@gmail.com"],
             subject: `New message from ${name}`,
             html: `
@@ -43,4 +43,6 @@ export async function sendEmail(
         return { success: false, message: "Something went wrong. Please try again." };
     }
 }
+
+
 

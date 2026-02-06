@@ -3,20 +3,12 @@ import Services from "./services";
 import Projects from "./components/projects";
 import About from "./components/about";
 import ContactForm from "./components/contact-form";
+import Navbar from "./components/navbar";
 
 export default function HomePage() {
   return (
     <main className="bg-[#f6f1ec] text-[#3f3a36]">
-      {/* NAVBAR */}
-      <header className="flex items-center justify-between px-10 py-6">
-        <span className="text-lg font-semibold">Katie Turner Dev</span>
-        <nav className="flex items-center gap-8">
-          <a href="#services">Services</a>
-          <a href="#portfolio">Portfolio</a>
-          <a href="#about">About</a>
-        </nav>
-      </header>
-
+      <Navbar />
       <Hero />
       <Services />
       <Projects />
